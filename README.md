@@ -1,7 +1,7 @@
-# OrangeHRM Playwright + Cucumber Framework
+# HRM Playwright BDD Framework
 
-[![CI - Playwright Cucumber Suite](https://github.com/geekingdevil/orangehrm-playwright-cucumber-framework/actions/workflows/ci.yml/badge.svg)](https://github.com/geekingdevil/orangehrm-playwright-cucumber-framework/actions/workflows/ci.yml)
-[![Allure Report](https://img.shields.io/badge/Allure-report-orange?logo=qameta)](https://geekingdevil.github.io/orangehrm-playwright-cucumber-framework/)
+[![CI - Playwright Cucumber Suite](https://github.com/GeekingDEVIL/hrm-playwright-bdd-framework/actions/workflows/ci.yml/badge.svg)](https://github.com/GeekingDEVIL/hrm-playwright-bdd-framework/actions/workflows/ci.yml)
+[![Allure Report](https://img.shields.io/badge/Allure-report-orange?logo=qameta)](https://geekingdevil.github.io/hrm-playwright-bdd-framework/)
 ![Playwright](https://img.shields.io/badge/Playwright-1.66-2EAD33?logo=playwright&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-5.7-3178C6?logo=typescript&logoColor=white)
 ![Cucumber](https://img.shields.io/badge/Cucumber-11-23D96C?logo=cucumber&logoColor=white)

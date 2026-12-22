@@ -1,5 +1,5 @@
 {
-  "name": "orangehrm-playwright-cucumber-framework",
+  "name": "hrm-playwright-bdd-framework",
   "version": "1.0.0",
   "description": "Playwright + TypeScript + Cucumber (BDD) test automation framework for the OrangeHRM demo with Allure reporting and GitHub Actions CI",
   "private": true,
