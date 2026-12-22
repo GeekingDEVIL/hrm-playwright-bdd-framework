@@ -1,5 +1,5 @@
 import { Given, Then, When } from "@cucumber/cucumber";
-import { expect } from "@playwright/test";
+import { expect } from "../support/expect";
 import { CustomWorld } from "../support/world";
 import { fullName, generateEmployee } from "../utils/dataGenerator";
 

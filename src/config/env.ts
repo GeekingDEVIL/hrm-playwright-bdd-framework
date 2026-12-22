@@ -28,7 +28,12 @@ export const env = {
     step: num(process.env.STEP_TIMEOUT_MS, 90_000),
   },
   apiCleanup: bool(process.env.API_CLEANUP, true),
+  /** Corporate / CI egress proxy, honoured by both the browser and the API client. */
+  proxy: process.env.HTTPS_PROXY || process.env.HTTP_PROXY || undefined,
+  proxyBypass: process.env.NO_PROXY || undefined,
 } as const;
+
+export const proxySettings = () => (env.proxy ? { server: env.proxy, bypass: env.proxyBypass } : undefined);
 
 export const routes = {
   login: "/web/index.php/auth/login",

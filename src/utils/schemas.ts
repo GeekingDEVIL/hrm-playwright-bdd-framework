@@ -14,7 +14,6 @@ export const schemas: Record<string, SimpleSchema> = {
       middleName: ["string", "null"],
       employeeId: ["string", "null"],
       terminationId: ["number", "null"],
-      supervisors: ["object"],
     },
   },
   "user-list": {

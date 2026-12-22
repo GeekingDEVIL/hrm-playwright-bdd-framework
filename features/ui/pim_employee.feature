@@ -16,5 +16,5 @@ Feature: PIM - Employee management
 
   @regression
   Scenario: Searching for an unknown employee id shows no records
-    When the user searches the employee list by employee id "ZZ-NOPE-404"
+    When the user searches the employee list by employee id "ZZNOPE0000"
     Then the employee list should show "No Records Found"

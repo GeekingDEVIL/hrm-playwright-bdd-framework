@@ -2,7 +2,7 @@
 
 [![CI - Playwright Cucumber Suite](https://github.com/geekingdevil/orangehrm-playwright-cucumber-framework/actions/workflows/ci.yml/badge.svg)](https://github.com/geekingdevil/orangehrm-playwright-cucumber-framework/actions/workflows/ci.yml)
 [![Allure Report](https://img.shields.io/badge/Allure-report-orange?logo=qameta)](https://geekingdevil.github.io/orangehrm-playwright-cucumber-framework/)
-![Playwright](https://img.shields.io/badge/Playwright-1.49-2EAD33?logo=playwright&logoColor=white)
+![Playwright](https://img.shields.io/badge/Playwright-1.66-2EAD33?logo=playwright&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-5.7-3178C6?logo=typescript&logoColor=white)
 ![Cucumber](https://img.shields.io/badge/Cucumber-11-23D96C?logo=cucumber&logoColor=white)
 ![Node](https://img.shields.io/badge/Node-20%2B-339933?logo=node.js&logoColor=white)
@@ -44,7 +44,7 @@ A **Playwright + TypeScript + Cucumber (BDD)** test automation framework for the
 | UI     | Login (valid, invalid, empty, logout)  | 4 (+ outline rows) |
 | UI     | Dashboard widgets, side-menu navigation, menu search | 3 (+ outline rows) |
 | UI     | PIM: add employee, search by id        | 2 |
-| API    | PIM employees: list, CRUD, validation, 404 | 4 |
+| API    | PIM employees: list, CRUD, validation, invalid parameter | 4 |
 | API    | Admin users: list + contract, unauthenticated | 2 |
 | Hybrid | Create via API → verify in UI; add via UI → verify via API | 2 |
 

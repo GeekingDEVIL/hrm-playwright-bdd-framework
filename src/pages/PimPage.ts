@@ -1,4 +1,5 @@
-import { Locator, Page, expect } from "@playwright/test";
+import { Locator, Page } from "@playwright/test";
+import { expect } from "../support/expect";
 import { routes } from "../config/env";
 import { EmployeeData } from "../utils/dataGenerator";
 import { BasePage } from "./BasePage";
@@ -40,6 +41,7 @@ export class PimPage extends BasePage {
   }
 
   async openEmployeeList(): Promise<void> {
+    await this.waitForAuthenticated();
     await this.goto(routes.pimEmployeeList);
     await this.waitForLoader();
     await expect(this.addButton).toBeVisible();
@@ -47,11 +49,12 @@ export class PimPage extends BasePage {
 
   async addEmployee(employee: EmployeeData): Promise<void> {
     await this.addButton.click();
+    await this.waitForLoader();
     await expect(this.firstName).toBeVisible();
-    await this.firstName.fill(employee.firstName);
-    if (employee.middleName) await this.middleName.fill(employee.middleName);
-    await this.lastName.fill(employee.lastName);
-    await this.employeeIdInput.fill(employee.employeeId);
+    await this.fillStable(this.firstName, employee.firstName);
+    if (employee.middleName) await this.fillStable(this.middleName, employee.middleName);
+    await this.fillStable(this.lastName, employee.lastName);
+    await this.fillStable(this.employeeIdInput, employee.employeeId);
     await this.saveButton.click();
     await expect(this.page).toHaveURL(/\/pim\/viewPersonalDetails/);
     await this.waitForLoader();
@@ -63,13 +66,13 @@ export class PimPage extends BasePage {
   }
 
   async searchByEmployeeId(employeeId: string): Promise<void> {
-    await this.searchEmployeeId.fill(employeeId);
+    await this.fillStable(this.searchEmployeeId, employeeId);
     await this.searchButton.click();
     await this.waitForLoader();
   }
 
   async searchByEmployeeName(name: string): Promise<void> {
-    await this.searchEmployeeName.fill(name);
+    await this.fillStable(this.searchEmployeeName, name);
     await this.searchButton.click();
     await this.waitForLoader();
   }

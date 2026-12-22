@@ -1,5 +1,5 @@
 import { DataTable, Then, When } from "@cucumber/cucumber";
-import { expect } from "@playwright/test";
+import { expect } from "../support/expect";
 import { CustomWorld } from "../support/world";
 
 Then("the dashboard should be displayed", async function (this: CustomWorld) {

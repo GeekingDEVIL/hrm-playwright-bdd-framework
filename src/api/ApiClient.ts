@@ -1,5 +1,5 @@
 import { APIRequestContext, APIResponse, request } from "@playwright/test";
-import { env, routes } from "../config/env";
+import { env, proxySettings, routes } from "../config/env";
 import { logger } from "../utils/logger";
 
 /**
@@ -16,6 +16,7 @@ export class ApiClient {
       this.context = await request.newContext({
         baseURL: env.baseUrl,
         ignoreHTTPSErrors: true,
+        proxy: proxySettings(),
         extraHTTPHeaders: { Accept: "application/json, text/html;q=0.9" },
       });
     }

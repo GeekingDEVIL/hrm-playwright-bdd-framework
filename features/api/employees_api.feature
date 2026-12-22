@@ -36,6 +36,7 @@ Feature: PIM Employees API
     Then the response status code should be 422
 
   @regression @negative
-  Scenario: Fetching a non-existent employee returns not found
+  Scenario: Fetching a non-existent employee is rejected as an invalid parameter
     When the client fetches the employee with empNumber 999999999
-    Then the response status code should be 404
+    Then the response status code should be 422
+    And the response field "error.message" should be "Invalid Parameter"

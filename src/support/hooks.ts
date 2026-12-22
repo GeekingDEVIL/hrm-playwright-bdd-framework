@@ -9,7 +9,7 @@ import {
   setDefaultTimeout,
 } from "@cucumber/cucumber";
 import { Browser, chromium, firefox, webkit } from "@playwright/test";
-import { env } from "../config/env";
+import { env, proxySettings } from "../config/env";
 import { logger } from "../utils/logger";
 import { CustomWorld } from "./world";
 
@@ -23,6 +23,7 @@ const launchBrowser = async (): Promise<Browser> => {
     headless: env.headless,
     slowMo: env.slowMo,
     executablePath: env.executablePath,
+    proxy: proxySettings(),
     args: env.browser === "chromium" ? ["--disable-dev-shm-usage", "--no-sandbox"] : [],
   });
 };
