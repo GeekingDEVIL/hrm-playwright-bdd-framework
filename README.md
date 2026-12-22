@@ -77,6 +77,10 @@ open reports/cucumber-report.html
 npx playwright show-trace reports/traces/<scenario>.zip   # trace of a failed scenario
 ```
 
+Formatters (Allure, HTML, JSON, JUnit, rerun) are configured in `cucumber.js`. Passing `--format` on the command line
+**replaces** that list, so prefer `TAGS=... npm test` or `--profile ci` over ad-hoc `--format` flags, or the Allure
+results will not be written.
+
 ## CI/CD
 
 `.github/workflows/ci.yml` runs on every push and pull request to `main`, nightly at 03:30 UTC, and on demand with a custom tag expression and browser.
