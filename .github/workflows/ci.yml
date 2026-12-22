@@ -1,0 +1,131 @@
+name: CI - Playwright Cucumber Suite
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  schedule:
+    # Nightly regression at 03:30 UTC
+    - cron: "30 3 * * *"
+  workflow_dispatch:
+    inputs:
+      tags:
+        description: "Cucumber tag expression"
+        required: false
+        default: "@regression"
+      browser:
+        description: "Browser (chromium | firefox | webkit)"
+        required: false
+        default: "chromium"
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  test:
+    name: Run Cucumber suite (${{ github.event.inputs.browser || 'chromium' }})
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Lint & type-check
+        run: |
+          npm run lint
+          npm run typecheck
+
+      - name: Install Playwright browser
+        run: npx playwright install --with-deps ${{ github.event.inputs.browser || 'chromium' }}
+
+      - name: Run tests
+        env:
+          BROWSER: ${{ github.event.inputs.browser || 'chromium' }}
+          HEADLESS: "true"
+          PARALLEL: "2"
+          RETRY: "1"
+        run: |
+          TAGS="${{ github.event.inputs.tags }}"
+          if [ -z "$TAGS" ]; then
+            if [ "${{ github.event_name }}" = "pull_request" ]; then TAGS="@smoke"; else TAGS="@regression"; fi
+          fi
+          echo "Running with tags: $TAGS on $BROWSER"
+          TAGS="$TAGS and not @wip" npx cucumber-js --profile ci
+
+      - name: Upload Allure results
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: allure-results
+          path: allure-results
+          retention-days: 14
+
+      - name: Upload Cucumber reports, traces & videos
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: cucumber-reports
+          path: reports
+          retention-days: 14
+
+      - name: Publish test summary
+        if: always()
+        uses: dorny/test-reporter@v1
+        with:
+          name: Cucumber results
+          path: reports/cucumber-junit.xml
+          reporter: java-junit
+          fail-on-error: false
+
+  allure-report:
+    name: Build & publish Allure report
+    needs: test
+    if: always() && github.event_name != 'pull_request'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+
+    steps:
+      - name: Download Allure results
+        uses: actions/download-artifact@v4
+        with:
+          name: allure-results
+          path: allure-results
+
+      - name: Load report history from gh-pages
+        uses: actions/checkout@v4
+        continue-on-error: true
+        with:
+          ref: gh-pages
+          path: gh-pages
+
+      - name: Generate Allure report with history
+        uses: simple-elf/allure-report-action@v1.12
+        with:
+          allure_results: allure-results
+          allure_history: allure-history
+          gh_pages: gh-pages
+          keep_reports: 20
+
+      - name: Deploy report to GitHub Pages
+        uses: peaceiris/actions-gh-pages@v4
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_branch: gh-pages
+          publish_dir: allure-history
