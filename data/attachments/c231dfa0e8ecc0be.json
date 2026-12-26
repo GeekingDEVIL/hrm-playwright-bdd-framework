@@ -1,0 +1,26 @@
+{
+  "url": "https://opensource-demo.orangehrmlive.com/web/index.php/api/v2/pim/employees/193/personal-details",
+  "status": 200,
+  "body": {
+    "data": {
+      "empNumber": 193,
+      "lastName": "Updated",
+      "firstName": "Aaravzaf",
+      "middleName": "",
+      "employeeId": "PW8402999",
+      "otherId": "",
+      "drivingLicenseNo": "",
+      "drivingLicenseExpiredDate": null,
+      "gender": null,
+      "maritalStatus": "",
+      "birthday": null,
+      "terminationId": null,
+      "nationality": {
+        "id": null,
+        "name": null
+      }
+    },
+    "meta": [],
+    "rels": []
+  }
+}

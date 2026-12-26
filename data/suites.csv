@@ -1,0 +1,60 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"Data created through one channel must be visible through the other.","21295","Employee created through the API appears in the UI employee list","","Sat Dec 26 10:29:06 UTC 2026","passed","Sat Dec 26 10:29:27 UTC 2026","","","",""
+"As an OrangeHRM user
+  I want to sign in with my credentials
+  So that I can access the HR application","3365","Login is rejected for invalid credentials","","Sat Dec 26 10:30:06 UTC 2026","passed","Sat Dec 26 10:30:09 UTC 2026","","","",""
+"The v2 PIM API lets authenticated users list, create, read, update and delete employees.","3874","List employees","","Sat Dec 26 10:28:53 UTC 2026","passed","Sat Dec 26 10:28:56 UTC 2026","","","",""
+"The v2 PIM API lets authenticated users list, create, read, update and delete employees.","4118","Creating an employee without a first name is rejected","","Sat Dec 26 10:28:57 UTC 2026","passed","Sat Dec 26 10:29:01 UTC 2026","","","",""
+"As a logged-in user
+  I want to see the dashboard widgets and reach every module
+  So that I can navigate the application quickly","9425","Navigate to a module from the side menu","","Sat Dec 26 10:29:44 UTC 2026","passed","Sat Dec 26 10:29:53 UTC 2026","","","",""
+"As a logged-in user
+  I want to see the dashboard widgets and reach every module
+  So that I can navigate the application quickly","9149","Navigate to a module from the side menu","","Sat Dec 26 10:29:44 UTC 2026","passed","Sat Dec 26 10:29:53 UTC 2026","","","",""
+"System users are exposed through the v2 admin API.","969","System users cannot be listed without a session","","Sat Dec 26 10:29:05 UTC 2026","passed","Sat Dec 26 10:29:06 UTC 2026","","","",""
+"As a logged-in user
+  I want to see the dashboard widgets and reach every module
+  So that I can navigate the application quickly","3862","Side menu search filters the menu items","","Sat Dec 26 10:30:00 UTC 2026","passed","Sat Dec 26 10:30:04 UTC 2026","","","",""
+"The v2 PIM API lets authenticated users list, create, read, update and delete employees.","5468","Fetching a non-existent employee is rejected as an invalid parameter","","Sat Dec 26 10:29:00 UTC 2026","passed","Sat Dec 26 10:29:06 UTC 2026","","","",""
+"The v2 PIM API lets authenticated users list, create, read, update and delete employees.","7835","Create, read, update and delete an employee","","Sat Dec 26 10:28:53 UTC 2026","passed","Sat Dec 26 10:29:00 UTC 2026","","","",""
+"As a logged-in user
+  I want to see the dashboard widgets and reach every module
+  So that I can navigate the application quickly","10368","Dashboard shows the standard widgets","","Sat Dec 26 10:29:27 UTC 2026","passed","Sat Dec 26 10:29:38 UTC 2026","","","",""
+"As a logged-in user
+  I want to see the dashboard widgets and reach every module
+  So that I can navigate the application quickly","7040","Navigate to a module from the side menu","","Sat Dec 26 10:29:53 UTC 2026","passed","Sat Dec 26 10:30:00 UTC 2026","","","",""
+"As a logged-in user
+  I want to see the dashboard widgets and reach every module
+  So that I can navigate the application quickly","6274","Navigate to a module from the side menu","","Sat Dec 26 10:29:53 UTC 2026","passed","Sat Dec 26 10:29:59 UTC 2026","","","",""
+"As a logged-in user
+  I want to see the dashboard widgets and reach every module
+  So that I can navigate the application quickly","6273","Navigate to a module from the side menu","","Sat Dec 26 10:29:38 UTC 2026","passed","Sat Dec 26 10:29:44 UTC 2026","","","",""
+"As an OrangeHRM user
+  I want to sign in with my credentials
+  So that I can access the HR application","2495","Login is rejected when both fields are empty","","Sat Dec 26 10:30:13 UTC 2026","passed","Sat Dec 26 10:30:15 UTC 2026","","","",""
+"As an OrangeHRM user
+  I want to sign in with my credentials
+  So that I can access the HR application","4019","Login is rejected for invalid credentials","","Sat Dec 26 10:30:09 UTC 2026","passed","Sat Dec 26 10:30:13 UTC 2026","","","",""
+"As an HR admin
+  I want to add and find employees
+  So that employee records stay accurate","14751","Add a new employee through the UI","","Sat Dec 26 10:30:15 UTC 2026","passed","Sat Dec 26 10:30:30 UTC 2026","","","",""
+"As an OrangeHRM user
+  I want to sign in with my credentials
+  So that I can access the HR application","4724","Login is rejected for invalid credentials","","Sat Dec 26 10:30:09 UTC 2026","passed","Sat Dec 26 10:30:14 UTC 2026","","","",""
+"As an HR admin
+  I want to add and find employees
+  So that employee records stay accurate","6231","Searching for an unknown employee id shows no records","","Sat Dec 26 10:30:22 UTC 2026","passed","Sat Dec 26 10:30:28 UTC 2026","","","",""
+"As an OrangeHRM user
+  I want to sign in with my credentials
+  So that I can access the HR application","4461","Successful login with valid admin credentials","","Sat Dec 26 10:30:04 UTC 2026","passed","Sat Dec 26 10:30:09 UTC 2026","","","",""
+"As a logged-in user
+  I want to see the dashboard widgets and reach every module
+  So that I can navigate the application quickly","6118","Navigate to a module from the side menu","","Sat Dec 26 10:29:59 UTC 2026","passed","Sat Dec 26 10:30:06 UTC 2026","","","",""
+"Data created through one channel must be visible through the other.","31191","Employee added through the UI can be fetched through the API","","Sat Dec 26 10:29:06 UTC 2026","passed","Sat Dec 26 10:29:38 UTC 2026","","","",""
+"System users are exposed through the v2 admin API.","4718","List system users","","Sat Dec 26 10:29:01 UTC 2026","passed","Sat Dec 26 10:29:05 UTC 2026","","","",""
+"As an OrangeHRM user
+  I want to sign in with my credentials
+  So that I can access the HR application","8130","Logged-in user can log out","","Sat Dec 26 10:30:14 UTC 2026","passed","Sat Dec 26 10:30:22 UTC 2026","","","",""
+"As a logged-in user
+  I want to see the dashboard widgets and reach every module
+  So that I can navigate the application quickly","5967","Navigate to a module from the side menu","","Sat Dec 26 10:29:38 UTC 2026","passed","Sat Dec 26 10:29:44 UTC 2026","","","",""

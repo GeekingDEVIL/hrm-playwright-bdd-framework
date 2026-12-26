@@ -1,0 +1,202 @@
+{
+  "url": "https://opensource-demo.orangehrmlive.com/web/index.php/api/v2/admin/users?limit=50&offset=0",
+  "status": 200,
+  "body": {
+    "data": [
+      {
+        "id": 61,
+        "userName": "$%^@#!(",
+        "deleted": false,
+        "status": true,
+        "employee": {
+          "empNumber": 165,
+          "employeeId": "0367010",
+          "firstName": "Jobin",
+          "middleName": "Mathew",
+          "lastName": "Sam",
+          "terminationId": null
+        },
+        "userRole": {
+          "id": 2,
+          "name": "ESS",
+          "displayName": "ESS"
+        }
+      },
+      {
+        "id": 58,
+        "userName": "12345",
+        "deleted": false,
+        "status": true,
+        "employee": {
+          "empNumber": 116,
+          "employeeId": "01715",
+          "firstName": "Amelia",
+          "middleName": "",
+          "lastName": "Brown",
+          "terminationId": null
+        },
+        "userRole": {
+          "id": 2,
+          "name": "ESS",
+          "displayName": "ESS"
+        }
+      },
+      {
+        "id": 1,
+        "userName": "Admin",
+        "deleted": false,
+        "status": true,
+        "employee": {
+          "empNumber": 7,
+          "employeeId": "muser",
+          "firstName": "lxbfYeaa",
+          "middleName": "lxbfYeaa",
+          "lastName": "lxbfYeaa",
+          "terminationId": null
+        },
+        "userRole": {
+          "id": 1,
+          "name": "Admin",
+          "displayName": "Admin"
+        }
+      },
+      {
+        "id": 59,
+        "userName": "Ananya",
+        "deleted": false,
+        "status": true,
+        "employee": {
+          "empNumber": 173,
+          "employeeId": "Emp123",
+          "firstName": "Ananya",
+          "middleName": "M",
+          "lastName": "Manju",
+          "terminationId": null
+        },
+        "userRole": {
+          "id": 2,
+          "name": "ESS",
+          "displayName": "ESS"
+        }
+      },
+      {
+        "id": 54,
+        "userName": "FMLName",
+        "deleted": false,
+        "status": true,
+        "employee": {
+          "empNumber": 137,
+          "employeeId": "1234",
+          "firstName": "Qwerty",
+          "middleName": "Qwerty",
+          "lastName": "LName",
+          "terminationId": null
+        },
+        "userRole": {
+          "id": 2,
+          "name": "ESS",
+          "displayName": "ESS"
+        }
+      },
+      {
+        "id": 55,
+        "userName": "FMLName1",
+        "deleted": false,
+        "status": true,
+        "employee": {
+          "empNumber": 157,
+          "employeeId": "1235",
+          "firstName": "FName",
+          "middleName": "Mname",
+          "lastName": "LName",
+          "terminationId": null
+        },
+        "userRole": {
+          "id": 2,
+          "name": "ESS",
+          "displayName": "ESS"
+        }
+      },
+      {
+        "id": 56,
+        "userName": "Jobinsam@6742",
+        "deleted": false,
+        "status": true,
+        "employee": {
+          "empNumber": 165,
+          "employeeId": "0367010",
+          "firstName": "Jobin",
+          "middleName": "Mathew",
+          "lastName": "Sam",
+          "terminationId": null
+        },
+        "userRole": {
+          "id": 2,
+          "name": "ESS",
+          "displayName": "ESS"
+        }
+      },
+      {
+        "id": 57,
+        "userName": "johndoe1796402167905",
+        "deleted": false,
+        "status": true,
+        "employee": {
+          "empNumber": 167,
+          "employeeId": "ID02167841",
+          "firstName": "John",
+          "middleName": "David",
+          "lastName": "Doe",
+          "terminationId": null
+        },
+        "userRole": {
+          "id": 2,
+          "name": "ESS",
+          "displayName": "ESS"
+        }
+      },
+      {
+        "id": 62,
+        "userName": "Mohamed1798280569074",
+        "deleted": false,
+        "status": true,
+        "employee": {
+          "empNumber": 161,
+          "employeeId": "0366",
+          "firstName": "Radha",
+          "middleName": "",
+          "lastName": "Gupta",
+          "terminationId": null
+        },
+        "userRole": {
+          "id": 2,
+          "name": "ESS",
+          "displayName": "ESS"
+        }
+      },
+      {
+        "id": 64,
+        "userName": "user29709",
+        "deleted": false,
+        "status": true,
+        "employee": {
+          "empNumber": 188,
+          "employeeId": "297091",
+          "firstName": "khaled",
+          "middleName": "Tarek",
+          "lastName": "sherif",
+          "terminationId": null
+        },
+        "userRole": {
+          "id": 2,
+          "name": "ESS",
+          "displayName": "ESS"
+        }
+      }
+    ],
+    "meta": {
+      "total": 10
+    },
+    "rels": []
+  }
+}

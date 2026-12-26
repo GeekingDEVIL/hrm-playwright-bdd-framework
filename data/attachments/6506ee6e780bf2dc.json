@@ -1,0 +1,11 @@
+{
+  "url": "https://opensource-demo.orangehrmlive.com/web/index.php/api/v2/pim/employees?employeeId=PW8402999&includeEmployees=onlyCurrent",
+  "status": 200,
+  "body": {
+    "data": [],
+    "meta": {
+      "total": 0
+    },
+    "rels": []
+  }
+}

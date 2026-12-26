@@ -1,0 +1,15 @@
+{
+  "url": "https://opensource-demo.orangehrmlive.com/web/index.php/api/v2/pim/employees",
+  "status": 422,
+  "body": {
+    "error": {
+      "status": "422",
+      "message": "Invalid Parameter",
+      "data": {
+        "invalidParamKeys": [
+          "firstName"
+        ]
+      }
+    }
+  }
+}

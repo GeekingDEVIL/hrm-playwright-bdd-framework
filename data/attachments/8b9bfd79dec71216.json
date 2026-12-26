@@ -1,0 +1,20 @@
+{
+  "url": "https://opensource-demo.orangehrmlive.com/web/index.php/api/v2/pim/employees?employeeId=PW5612451&includeEmployees=onlyCurrent",
+  "status": 200,
+  "body": {
+    "data": [
+      {
+        "empNumber": 195,
+        "lastName": "Vermavro",
+        "firstName": "Aaravhas",
+        "middleName": "",
+        "employeeId": "PW5612451",
+        "terminationId": null
+      }
+    ],
+    "meta": {
+      "total": 1
+    },
+    "rels": []
+  }
+}
