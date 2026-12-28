@@ -114,6 +114,12 @@ Formatters (Allure, HTML, JSON, JUnit, rerun) are configured in `cucumber.js`. P
 **replaces** that list, so prefer `TAGS=... npm test` or `--profile ci` over ad-hoc `--format` flags, or the Allure
 results will not be written.
 
+### macOS and Windows
+
+Nothing here is Linux-only: the same npm commands work in a macOS terminal and in PowerShell on Windows, and
+`npx playwright install` downloads the browser build for your OS. CI runs the API scenarios on Windows on every
+push, so that is tested rather than assumed.
+
 ## CI/CD
 
 `.github/workflows/ci.yml` runs on every push and pull request to `main`, nightly at 03:30 UTC, and on demand with a custom tag expression and browser.

@@ -94,6 +94,25 @@ jobs:
           reporter: java-junit
           fail-on-error: false
 
+  windows-api:
+    name: API scenarios on Windows
+    runs-on: windows-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+      - run: npm ci
+      - run: npx playwright install chromium
+      - name: Run the API scenarios
+        shell: bash
+        env:
+          HEADLESS: "true"
+          PARALLEL: "1"
+        run: TAGS="@api and not @wip" npx cucumber-js --profile ci
+
   allure-report:
     name: Build & publish Allure report
     needs: test
