@@ -8,6 +8,7 @@
 ![TypeScript](https://img.shields.io/badge/TypeScript-5.7-3178C6?logo=typescript&logoColor=white)
 ![Cucumber](https://img.shields.io/badge/Cucumber-11-23D96C?logo=cucumber&logoColor=white)
 ![Node](https://img.shields.io/badge/Node-20%2B-339933?logo=node.js&logoColor=white)
+![License](https://img.shields.io/badge/license-MIT-blue)
 
 <p align="center">
   <img src="docs/images/allure-overview.png" alt="Allure overview: 25 test cases, 100% passed, environment showing OrangeHRM demo, chromium, headless, Node 22" width="920">
@@ -129,6 +130,10 @@ After the first run on `main`, enable **Settings → Pages → Deploy from branc
 - **Isolation on a shared demo** – unique employee ids per scenario, removed in the `After` hook when `API_CLEANUP=true`.
 - **Parallel-safe** – one World, browser context and API request context per scenario.
 - **Debuggable failures** – full-page screenshot, URL and a Playwright trace are attached to failed scenarios.
+
+## License
+
+[MIT](LICENSE). Use it, fork it, point it at your own application; attribution is appreciated but not required.
 
 ## Author
 
