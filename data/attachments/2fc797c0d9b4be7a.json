@@ -1,0 +1,20 @@
+{
+  "url": "https://opensource-demo.orangehrmlive.com/web/index.php/api/v2/pim/employees?employeeId=PW3848007&includeEmployees=onlyCurrent",
+  "status": 200,
+  "body": {
+    "data": [
+      {
+        "empNumber": 255,
+        "lastName": "Khanijl",
+        "firstName": "Meeranfl",
+        "middleName": "",
+        "employeeId": "PW3848007",
+        "terminationId": null
+      }
+    ],
+    "meta": {
+      "total": 1
+    },
+    "rels": []
+  }
+}

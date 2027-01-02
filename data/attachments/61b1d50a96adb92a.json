@@ -1,0 +1,506 @@
+{
+  "url": "https://opensource-demo.orangehrmlive.com/web/index.php/api/v2/admin/users?limit=50&offset=0",
+  "status": 200,
+  "body": {
+    "data": [
+      {
+        "id": 1,
+        "userName": "Admin",
+        "deleted": false,
+        "status": true,
+        "employee": {
+          "empNumber": 7,
+          "employeeId": "55555",
+          "firstName": "John",
+          "middleName": "Mike",
+          "lastName": "Doe",
+          "terminationId": null
+        },
+        "userRole": {
+          "id": 1,
+          "name": "Admin",
+          "displayName": "Admin"
+        }
+      },
+      {
+        "id": 73,
+        "userName": "AdminKIPRdk",
+        "deleted": false,
+        "status": true,
+        "employee": {
+          "empNumber": 104,
+          "employeeId": "0312",
+          "firstName": "A8DCo",
+          "middleName": "4Ys",
+          "lastName": "010Z",
+          "terminationId": null
+        },
+        "userRole": {
+          "id": 1,
+          "name": "Admin",
+          "displayName": "Admin"
+        }
+      },
+      {
+        "id": 75,
+        "userName": "AdminlmgfDp",
+        "deleted": false,
+        "status": true,
+        "employee": {
+          "empNumber": 104,
+          "employeeId": "0312",
+          "firstName": "A8DCo",
+          "middleName": "4Ys",
+          "lastName": "010Z",
+          "terminationId": null
+        },
+        "userRole": {
+          "id": 1,
+          "name": "Admin",
+          "displayName": "Admin"
+        }
+      },
+      {
+        "id": 62,
+        "userName": "AdminnwvCma",
+        "deleted": false,
+        "status": true,
+        "employee": {
+          "empNumber": 104,
+          "employeeId": "0312",
+          "firstName": "A8DCo",
+          "middleName": "4Ys",
+          "lastName": "010Z",
+          "terminationId": null
+        },
+        "userRole": {
+          "id": 1,
+          "name": "Admin",
+          "displayName": "Admin"
+        }
+      },
+      {
+        "id": 100,
+        "userName": "AdminpAFTZU",
+        "deleted": false,
+        "status": true,
+        "employee": {
+          "empNumber": 104,
+          "employeeId": "0312",
+          "firstName": "A8DCo",
+          "middleName": "4Ys",
+          "lastName": "010Z",
+          "terminationId": null
+        },
+        "userRole": {
+          "id": 1,
+          "name": "Admin",
+          "displayName": "Admin"
+        }
+      },
+      {
+        "id": 78,
+        "userName": "AdminQCwHfZ",
+        "deleted": false,
+        "status": true,
+        "employee": {
+          "empNumber": 104,
+          "employeeId": "0312",
+          "firstName": "A8DCo",
+          "middleName": "4Ys",
+          "lastName": "010Z",
+          "terminationId": null
+        },
+        "userRole": {
+          "id": 1,
+          "name": "Admin",
+          "displayName": "Admin"
+        }
+      },
+      {
+        "id": 102,
+        "userName": "AdminrOLIFm",
+        "deleted": false,
+        "status": true,
+        "employee": {
+          "empNumber": 104,
+          "employeeId": "0312",
+          "firstName": "A8DCo",
+          "middleName": "4Ys",
+          "lastName": "010Z",
+          "terminationId": null
+        },
+        "userRole": {
+          "id": 1,
+          "name": "Admin",
+          "displayName": "Admin"
+        }
+      },
+      {
+        "id": 71,
+        "userName": "AdminsSJQcz",
+        "deleted": false,
+        "status": true,
+        "employee": {
+          "empNumber": 104,
+          "employeeId": "0312",
+          "firstName": "A8DCo",
+          "middleName": "4Ys",
+          "lastName": "010Z",
+          "terminationId": null
+        },
+        "userRole": {
+          "id": 1,
+          "name": "Admin",
+          "displayName": "Admin"
+        }
+      },
+      {
+        "id": 70,
+        "userName": "AdminZbmyQq",
+        "deleted": false,
+        "status": true,
+        "employee": {
+          "empNumber": 104,
+          "employeeId": "0312",
+          "firstName": "A8DCo",
+          "middleName": "4Ys",
+          "lastName": "010Z",
+          "terminationId": null
+        },
+        "userRole": {
+          "id": 1,
+          "name": "Admin",
+          "displayName": "Admin"
+        }
+      },
+      {
+        "id": 59,
+        "userName": "e2e_admin_1798884038351691",
+        "deleted": false,
+        "status": true,
+        "employee": {
+          "empNumber": 104,
+          "employeeId": "0312",
+          "firstName": "A8DCo",
+          "middleName": "4Ys",
+          "lastName": "010Z",
+          "terminationId": null
+        },
+        "userRole": {
+          "id": 1,
+          "name": "Admin",
+          "displayName": "Admin"
+        }
+      },
+      {
+        "id": 54,
+        "userName": "FMLName",
+        "deleted": false,
+        "status": true,
+        "employee": {
+          "empNumber": 137,
+          "employeeId": "1234",
+          "firstName": "Qwerty",
+          "middleName": "Qwerty",
+          "lastName": "LName",
+          "terminationId": null
+        },
+        "userRole": {
+          "id": 2,
+          "name": "ESS",
+          "displayName": "ESS"
+        }
+      },
+      {
+        "id": 55,
+        "userName": "FMLName1",
+        "deleted": false,
+        "status": true,
+        "employee": {
+          "empNumber": 157,
+          "employeeId": "1235",
+          "firstName": "FName",
+          "middleName": "Mname",
+          "lastName": "LName",
+          "terminationId": null
+        },
+        "userRole": {
+          "id": 2,
+          "name": "ESS",
+          "displayName": "ESS"
+        }
+      },
+      {
+        "id": 56,
+        "userName": "Jobinsam@6742",
+        "deleted": false,
+        "status": true,
+        "employee": {
+          "empNumber": 165,
+          "employeeId": "0367010",
+          "firstName": "Jobin",
+          "middleName": "Mathew",
+          "lastName": "Sam",
+          "terminationId": null
+        },
+        "userRole": {
+          "id": 2,
+          "name": "ESS",
+          "displayName": "ESS"
+        }
+      },
+      {
+        "id": 57,
+        "userName": "johndoe1796402167905",
+        "deleted": false,
+        "status": true,
+        "employee": {
+          "empNumber": 167,
+          "employeeId": "ID02167841",
+          "firstName": "John",
+          "middleName": "David",
+          "lastName": "Doe",
+          "terminationId": null
+        },
+        "userRole": {
+          "id": 2,
+          "name": "ESS",
+          "displayName": "ESS"
+        }
+      },
+      {
+        "id": 74,
+        "userName": "Neel123",
+        "deleted": false,
+        "status": true,
+        "employee": {
+          "empNumber": 178,
+          "employeeId": "0378",
+          "firstName": "Neel",
+          "middleName": "P",
+          "lastName": "W",
+          "terminationId": null
+        },
+        "userRole": {
+          "id": 2,
+          "name": "ESS",
+          "displayName": "ESS"
+        }
+      },
+      {
+        "id": 69,
+        "userName": "oh13mye98hon1yeb",
+        "deleted": false,
+        "status": true,
+        "employee": {
+          "empNumber": 169,
+          "employeeId": "0372",
+          "firstName": "OHthirteen",
+          "middleName": "",
+          "lastName": "Tsmye98hon1yeb",
+          "terminationId": null
+        },
+        "userRole": {
+          "id": 2,
+          "name": "ESS",
+          "displayName": "ESS"
+        }
+      },
+      {
+        "id": 77,
+        "userName": "oh13mye9vd7fmmw0",
+        "deleted": false,
+        "status": true,
+        "employee": {
+          "empNumber": 182,
+          "employeeId": "0382",
+          "firstName": "OHthirteen",
+          "middleName": "",
+          "lastName": "Tsmye9vd7fmmw0",
+          "terminationId": null
+        },
+        "userRole": {
+          "id": 2,
+          "name": "ESS",
+          "displayName": "ESS"
+        }
+      },
+      {
+        "id": 101,
+        "userName": "oh13myeah33zd2vq",
+        "deleted": false,
+        "status": true,
+        "employee": {
+          "empNumber": 239,
+          "employeeId": "0432",
+          "firstName": "OHthirteen",
+          "middleName": "",
+          "lastName": "Tsmyeah33zd2vq",
+          "terminationId": null
+        },
+        "userRole": {
+          "id": 2,
+          "name": "ESS",
+          "displayName": "ESS"
+        }
+      },
+      {
+        "id": 72,
+        "userName": "raj1122",
+        "deleted": false,
+        "status": true,
+        "employee": {
+          "empNumber": 101,
+          "employeeId": "123",
+          "firstName": "Rahul",
+          "middleName": "",
+          "lastName": "Das",
+          "terminationId": null
+        },
+        "userRole": {
+          "id": 1,
+          "name": "Admin",
+          "displayName": "Admin"
+        }
+      },
+      {
+        "id": 68,
+        "userName": "testuser1798884218269",
+        "deleted": false,
+        "status": true,
+        "employee": {
+          "empNumber": 104,
+          "employeeId": "0312",
+          "firstName": "A8DCo",
+          "middleName": "4Ys",
+          "lastName": "010Z",
+          "terminationId": null
+        },
+        "userRole": {
+          "id": 1,
+          "name": "Admin",
+          "displayName": "Admin"
+        }
+      },
+      {
+        "id": 65,
+        "userName": "testuser_1c93a118",
+        "deleted": false,
+        "status": true,
+        "employee": {
+          "empNumber": 104,
+          "employeeId": "0312",
+          "firstName": "A8DCo",
+          "middleName": "4Ys",
+          "lastName": "010Z",
+          "terminationId": null
+        },
+        "userRole": {
+          "id": 2,
+          "name": "ESS",
+          "displayName": "ESS"
+        }
+      },
+      {
+        "id": 61,
+        "userName": "testuser_46ead8b7",
+        "deleted": false,
+        "status": false,
+        "employee": {
+          "empNumber": 104,
+          "employeeId": "0312",
+          "firstName": "A8DCo",
+          "middleName": "4Ys",
+          "lastName": "010Z",
+          "terminationId": null
+        },
+        "userRole": {
+          "id": 2,
+          "name": "ESS",
+          "displayName": "ESS"
+        }
+      },
+      {
+        "id": 64,
+        "userName": "testuser_d19d765b",
+        "deleted": false,
+        "status": false,
+        "employee": {
+          "empNumber": 104,
+          "employeeId": "0312",
+          "firstName": "A8DCo",
+          "middleName": "4Ys",
+          "lastName": "010Z",
+          "terminationId": null
+        },
+        "userRole": {
+          "id": 2,
+          "name": "ESS",
+          "displayName": "ESS"
+        }
+      },
+      {
+        "id": 66,
+        "userName": "testuser_dffeae8c",
+        "deleted": false,
+        "status": true,
+        "employee": {
+          "empNumber": 104,
+          "employeeId": "0312",
+          "firstName": "A8DCo",
+          "middleName": "4Ys",
+          "lastName": "010Z",
+          "terminationId": null
+        },
+        "userRole": {
+          "id": 2,
+          "name": "ESS",
+          "displayName": "ESS"
+        }
+      },
+      {
+        "id": 63,
+        "userName": "testuser_f5a716e8",
+        "deleted": false,
+        "status": false,
+        "employee": {
+          "empNumber": 104,
+          "employeeId": "0312",
+          "firstName": "A8DCo",
+          "middleName": "4Ys",
+          "lastName": "010Z",
+          "terminationId": null
+        },
+        "userRole": {
+          "id": 2,
+          "name": "ESS",
+          "displayName": "ESS"
+        }
+      },
+      {
+        "id": 67,
+        "userName": "testuser_fd1fb205",
+        "deleted": false,
+        "status": true,
+        "employee": {
+          "empNumber": 104,
+          "employeeId": "0312",
+          "firstName": "A8DCo",
+          "middleName": "4Ys",
+          "lastName": "010Z",
+          "terminationId": null
+        },
+        "userRole": {
+          "id": 2,
+          "name": "ESS",
+          "displayName": "ESS"
+        }
+      }
+    ],
+    "meta": {
+      "total": 26
+    },
+    "rels": []
+  }
+}

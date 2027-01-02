@@ -1,0 +1,60 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"As a logged-in user
+  I want to see the dashboard widgets and reach every module
+  So that I can navigate the application quickly","6957","Navigate to a module from the side menu","","Sat Jan 02 10:42:53 UTC 2027","passed","Sat Jan 02 10:43:00 UTC 2027","","","",""
+"As a logged-in user
+  I want to see the dashboard widgets and reach every module
+  So that I can navigate the application quickly","3895","Side menu search filters the menu items","","Sat Jan 02 10:43:09 UTC 2027","passed","Sat Jan 02 10:43:13 UTC 2027","","","",""
+"As an OrangeHRM user
+  I want to sign in with my credentials
+  So that I can access the HR application","6101","Logged-in user can log out","","Sat Jan 02 10:43:22 UTC 2027","passed","Sat Jan 02 10:43:28 UTC 2027","","","",""
+"As an OrangeHRM user
+  I want to sign in with my credentials
+  So that I can access the HR application","2568","Login is rejected when both fields are empty","","Sat Jan 02 10:43:22 UTC 2027","passed","Sat Jan 02 10:43:25 UTC 2027","","","",""
+"The v2 PIM API lets authenticated users list, create, read, update and delete employees.","1674","List employees","","Sat Jan 02 10:42:27 UTC 2027","passed","Sat Jan 02 10:42:28 UTC 2027","","","",""
+"As a logged-in user
+  I want to see the dashboard widgets and reach every module
+  So that I can navigate the application quickly","7251","Navigate to a module from the side menu","","Sat Jan 02 10:43:02 UTC 2027","passed","Sat Jan 02 10:43:09 UTC 2027","","","",""
+"As an OrangeHRM user
+  I want to sign in with my credentials
+  So that I can access the HR application","5758","Successful login with valid admin credentials","","Sat Jan 02 10:43:13 UTC 2027","passed","Sat Jan 02 10:43:19 UTC 2027","","","",""
+"As a logged-in user
+  I want to see the dashboard widgets and reach every module
+  So that I can navigate the application quickly","5545","Navigate to a module from the side menu","","Sat Jan 02 10:43:08 UTC 2027","passed","Sat Jan 02 10:43:13 UTC 2027","","","",""
+"As a logged-in user
+  I want to see the dashboard widgets and reach every module
+  So that I can navigate the application quickly","6669","Navigate to a module from the side menu","","Sat Jan 02 10:42:55 UTC 2027","passed","Sat Jan 02 10:43:02 UTC 2027","","","",""
+"Data created through one channel must be visible through the other.","14075","Employee added through the UI can be fetched through the API","","Sat Jan 02 10:42:31 UTC 2027","passed","Sat Jan 02 10:42:45 UTC 2027","","","",""
+"As a logged-in user
+  I want to see the dashboard widgets and reach every module
+  So that I can navigate the application quickly","7316","Navigate to a module from the side menu","","Sat Jan 02 10:43:00 UTC 2027","passed","Sat Jan 02 10:43:08 UTC 2027","","","",""
+"As an HR admin
+  I want to add and find employees
+  So that employee records stay accurate","5734","Searching for an unknown employee id shows no records","","Sat Jan 02 10:43:28 UTC 2027","passed","Sat Jan 02 10:43:34 UTC 2027","","","",""
+"As an OrangeHRM user
+  I want to sign in with my credentials
+  So that I can access the HR application","5654","Login is rejected for invalid credentials","","Sat Jan 02 10:43:13 UTC 2027","passed","Sat Jan 02 10:43:19 UTC 2027","","","",""
+"As an OrangeHRM user
+  I want to sign in with my credentials
+  So that I can access the HR application","3083","Login is rejected for invalid credentials","","Sat Jan 02 10:43:19 UTC 2027","passed","Sat Jan 02 10:43:22 UTC 2027","","","",""
+"The v2 PIM API lets authenticated users list, create, read, update and delete employees.","2626","Create, read, update and delete an employee","","Sat Jan 02 10:42:27 UTC 2027","passed","Sat Jan 02 10:42:29 UTC 2027","","","",""
+"As an HR admin
+  I want to add and find employees
+  So that employee records stay accurate","12106","Add a new employee through the UI","","Sat Jan 02 10:43:25 UTC 2027","passed","Sat Jan 02 10:43:37 UTC 2027","","","",""
+"System users are exposed through the v2 admin API.","1367","List system users","","Sat Jan 02 10:42:30 UTC 2027","passed","Sat Jan 02 10:42:31 UTC 2027","","","",""
+"As a logged-in user
+  I want to see the dashboard widgets and reach every module
+  So that I can navigate the application quickly","10027","Navigate to a module from the side menu","","Sat Jan 02 10:42:45 UTC 2027","passed","Sat Jan 02 10:42:55 UTC 2027","","","",""
+"The v2 PIM API lets authenticated users list, create, read, update and delete employees.","1544","Fetching a non-existent employee is rejected as an invalid parameter","","Sat Jan 02 10:42:29 UTC 2027","passed","Sat Jan 02 10:42:31 UTC 2027","","","",""
+"System users are exposed through the v2 admin API.","504","System users cannot be listed without a session","","Sat Jan 02 10:42:31 UTC 2027","passed","Sat Jan 02 10:42:31 UTC 2027","","","",""
+"As an OrangeHRM user
+  I want to sign in with my credentials
+  So that I can access the HR application","3210","Login is rejected for invalid credentials","","Sat Jan 02 10:43:19 UTC 2027","passed","Sat Jan 02 10:43:22 UTC 2027","","","",""
+"As a logged-in user
+  I want to see the dashboard widgets and reach every module
+  So that I can navigate the application quickly","9083","Navigate to a module from the side menu","","Sat Jan 02 10:42:44 UTC 2027","passed","Sat Jan 02 10:42:53 UTC 2027","","","",""
+"As a logged-in user
+  I want to see the dashboard widgets and reach every module
+  So that I can navigate the application quickly","4742","Dashboard shows the standard widgets","","Sat Jan 02 10:42:40 UTC 2027","passed","Sat Jan 02 10:42:44 UTC 2027","","","",""
+"Data created through one channel must be visible through the other.","8565","Employee created through the API appears in the UI employee list","","Sat Jan 02 10:42:31 UTC 2027","passed","Sat Jan 02 10:42:40 UTC 2027","","","",""
+"The v2 PIM API lets authenticated users list, create, read, update and delete employees.","1343","Creating an employee without a first name is rejected","","Sat Jan 02 10:42:28 UTC 2027","passed","Sat Jan 02 10:42:30 UTC 2027","","","",""

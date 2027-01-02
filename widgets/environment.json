@@ -1,0 +1,1 @@
+[{"values":["OrangeHRM 5 (open source demo)"],"name":"application"},{"values":["https://opensource-demo.orangehrmlive.com"],"name":"baseUrl"},{"values":["chromium"],"name":"browser"},{"values":["true"],"name":"headless"},{"values":["v20.20.2"],"name":"node"},{"values":["linux"],"name":"os"}]

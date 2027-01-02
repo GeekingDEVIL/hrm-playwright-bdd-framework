@@ -1,0 +1,16 @@
+{
+  "url": "https://opensource-demo.orangehrmlive.com/web/index.php/api/v2/pim/employees",
+  "status": 200,
+  "body": {
+    "data": {
+      "empNumber": 253,
+      "lastName": "Vermactl",
+      "firstName": "Aaravubx",
+      "middleName": "",
+      "employeeId": "PW7380177",
+      "terminationId": null
+    },
+    "meta": [],
+    "rels": []
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "url": "https://opensource-demo.orangehrmlive.com/web/index.php/api/v2/pim/employees?limit=10&offset=0&includeEmployees=onlyCurrent&sortField=employee.firstName&sortOrder=ASC",
+  "status": 200,
+  "body": {
+    "data": [
+      {
+        "empNumber": 104,
+        "lastName": "010Z",
+        "firstName": "A8DCo",
+        "middleName": "4Ys",
+        "employeeId": "0312",
+        "terminationId": null
+      },
+      {
+        "empNumber": 253,
+        "lastName": "Vermactl",
+        "firstName": "Aaravubx",
+        "middleName": "",
+        "employeeId": "PW7380177",
+        "terminationId": null
+      },
+      {
+        "empNumber": 116,
+        "lastName": "Brown",
+        "firstName": "Amelia",
+        "middleName": "",
+        "employeeId": "01715",
+        "terminationId": null
+      },
+      {
+        "empNumber": 155,
+        "lastName": "t",
+        "firstName": "aniket",
+        "middleName": "t",
+        "employeeId": "0360",
+        "terminationId": null
+      },
+      {
+        "empNumber": 172,
+        "lastName": "patil",
+        "firstName": "aniket",
+        "middleName": "Ashok",
+        "employeeId": "969",
+        "terminationId": null
+      },
+      {
+        "empNumber": 163,
+        "lastName": "Tyson",
+        "firstName": "Ash",
+        "middleName": "J",
+        "employeeId": "0367",
+        "terminationId": null
+      },
+      {
+        "empNumber": 180,
+        "lastName": "Edit01f3a6",
+        "firstName": "Automated",
+        "middleName": "",
+        "employeeId": "0380",
+        "terminationId": null
+      },
+      {
+        "empNumber": 90,
+        "lastName": "ravi",
+        "firstName": "bala",
+        "middleName": "kumar",
+        "employeeId": "0303",
+        "terminationId": null
+      },
+      {
+        "empNumber": 83,
+        "lastName": "hbfqkhjfqbhbfqkhjfqb",
+        "firstName": "bmrtahvwhibmrtahvwhi",
+        "middleName": "",
+        "employeeId": "0292",
+        "terminationId": null
+      },
+      {
+        "empNumber": 244,
+        "lastName": "Carter",
+        "firstName": "Charles",
+        "middleName": "",
+        "employeeId": "3200",
+        "terminationId": null
+      }
+    ],
+    "meta": {
+      "total": 126
+    },
+    "rels": []
+  }
+}
